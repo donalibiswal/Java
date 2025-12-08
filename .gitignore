@@ -1,0 +1,17 @@
+# Java compiled files
+*.class
+
+# Build directories
+/out/
+/bin/
+/target/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# VS Code settings
+.vscode/
+
+# System files
+.DS_Store

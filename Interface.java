@@ -1,4 +1,3 @@
-package src;
 interface Printable{
     public void display(){
         System.out.println("hello");
