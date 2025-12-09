@@ -1,27 +1,21 @@
-# Java class files
+# Ignore Java class files
 *.class
 
-# Package files
-*.jar
-*.war
-*.ear
-
-# VS Code settings
-.vscode/
-
-# Java project output directories
+# Ignore build directories
 bin/
 out/
 target/
-build/
 
-# IntelliJ / Android Studio (if created accidentally)
+# Ignore IntelliJ IDEA project files
 .idea/
 *.iml
 
-# Logs
+# Ignore VS Code settings
+.vscode/
+
+# Ignore logs
 *.log
 
-# OS files
+# Ignore OS files
 .DS_Store
 Thumbs.db
